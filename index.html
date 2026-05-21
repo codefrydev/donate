@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support CodeFryDev | Donate</title>
+    <meta name="description" content="Support CodeFryDev — help keep free browser tools, games, and AI apps available for everyone at codefrydev.in.">
+    <link rel="canonical" href="https://codefrydev.in/donate">
+    <link rel="icon" href="https://codefrydev.in/favicon.ico" type="image/x-icon">
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "mxr4hxioh4");
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <script>
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+    
+    <style>
+        :root {
+            --apple-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color-scheme: light;
+        }
+
+        .dark {
+            color-scheme: dark;
+        }
+        
+        body {
+            font-family: var(--apple-font);
+            background-color: #f3f4f6;
+        }
+
+        /* Subtle grid texture */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+            background-size: 24px 24px;
+            opacity: 0.5;
+        }
+        .dark body::before {
+            background-image: radial-gradient(rgba(148, 163, 184, 0.15) 1px, transparent 1px);
+            opacity: 0.35;
+        }
+
+        /* Staggered fade-in up animation for links */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0;
+        }
+
+        /* Glassmorphism Background Blobs Animation */
+        @keyframes blob {
+            0% { transform: translate(0px, 0px) scale(1); }
+            33% { transform: translate(30px, -50px) scale(1.1); }
+            66% { transform: translate(-20px, 20px) scale(0.9); }
+            100% { transform: translate(0px, 0px) scale(1); }
+        }
+        .animate-blob {
+            animation: blob 10s infinite;
+        }
+        .animation-delay-2000 {
+            animation-delay: 2s;
+        }
+        .animation-delay-4000 {
+            animation-delay: 4s;
+        }
+
+        /* Glass Card Utilities */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 2px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.04);
+        }
+        .glass-icon-bg {
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.4);
+        }
+
+        /* Dark mode — aligned with codefrydev.in slate palette */
+        .dark .glass-card {
+            background: rgba(30, 41, 59, 0.72);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            box-shadow:
+                inset 0 1px 0 rgba(255, 255, 255, 0.04),
+                0 4px 24px rgba(0, 0, 0, 0.35);
+        }
+        .dark .glass-card:hover {
+            background: rgba(51, 65, 85, 0.78);
+            border-color: rgba(148, 163, 184, 0.28);
+            box-shadow:
+                inset 0 1px 0 rgba(255, 255, 255, 0.06),
+                0 8px 32px rgba(0, 0, 0, 0.45);
+        }
+        .dark .glass-icon-bg {
+            background: rgba(15, 23, 42, 0.55);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            box-shadow: none;
+        }
+        .dark #theme-toggle {
+            background: rgba(30, 41, 59, 0.9);
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+        }
+        .dark #theme-toggle:hover {
+            background: rgba(51, 65, 85, 0.95);
+            border-color: rgba(148, 163, 184, 0.35);
+        }
+        .dark .ambient-blob {
+            opacity: 0.4;
+        }
+        .dark .social-link {
+            color: #94a3b8;
+            padding: 0.625rem;
+            border-radius: 9999px;
+        }
+        .dark .social-link:hover {
+            color: #f1f5f9;
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .dark .footer-brand {
+            color: #64748b;
+        }
+        .dark .footer-brand:hover {
+            color: #cbd5e1;
+        }
+
+        /* Brand logo avatar */
+        .brand-logo-wrap {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 7rem;
+            height: 7rem;
+            padding: 0.875rem;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.85);
+            border: 3px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .brand-logo-wrap:hover {
+            transform: scale(1.05);
+        }
+        .brand-logo {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: filter 0.3s ease;
+        }
+        /* Black logo on light, crisp white on dark (matches codefrydev.in) */
+        .dark .brand-logo {
+            filter: invert(1) brightness(1.15) contrast(1.05);
+        }
+        .dark .brand-logo-wrap {
+            background: #0f172a;
+            border-color: rgba(255, 255, 255, 0.14);
+            box-shadow:
+                0 0 0 1px rgba(255, 255, 255, 0.06),
+                0 8px 28px rgba(0, 0, 0, 0.45),
+                0 0 40px rgba(255, 255, 255, 0.04);
+        }
+    </style>
+</head>
+<body class="text-gray-900 dark:text-gray-100 min-h-screen relative overflow-x-hidden flex flex-col items-center py-12 px-4 sm:px-6 lg:px-8 selection:bg-gray-200 dark:selection:bg-gray-700 selection:text-gray-900 dark:selection:text-gray-100 bg-[#f3f4f6] dark:bg-[#0f172a] transition-colors duration-500">
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="fixed top-4 right-4 z-50 p-2.5 rounded-full glass-card text-gray-500 dark:text-slate-300 hover:text-gray-900 dark:hover:text-white transition-all duration-300" aria-label="Toggle Dark Mode">
+        <!-- Sun Icon (shows in dark mode) -->
+        <svg id="theme-toggle-light-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4.22 2.32a1 1 0 011.415 0l.708.708a1 1 0 01-1.414 1.415l-.708-.708a1 1 0 010-1.415zm3.78 5.68a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM14.22 15.68a1 1 0 010 1.415l-.708.708a1 1 0 01-1.414-1.415l.708-.708a1 1 0 011.415 0zM10 16a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zm-4.22-2.32a1 1 0 01-1.415 0l-.708-.708a1 1 0 011.414-1.415l.708.708a1 1 0 010 1.415zM2 10a1 1 0 011-1h1a1 1 0 110 2H3a1 1 0 01-1-1zm1.78-5.68a1 1 0 010-1.415l.708-.708a1 1 0 011.414 1.415l-.708.708a1 1 0 01-1.415 0zM10 5a5 5 0 100 10 5 5 0 000-10z"></path></svg>
+        <!-- Moon Icon (shows in light mode) -->
+        <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+    </button>
+
+    <!-- Ambient Glass Background Blobs -->
+    <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none transition-opacity duration-500">
+        <div class="ambient-blob absolute top-[0%] left-[10%] w-[400px] h-[400px] rounded-full bg-gray-200 dark:bg-blue-900/30 mix-blend-multiply dark:mix-blend-screen filter blur-[80px] animate-blob"></div>
+        <div class="ambient-blob absolute top-[20%] right-[5%] w-[350px] h-[350px] rounded-full bg-gray-300/70 dark:bg-indigo-900/25 mix-blend-multiply dark:mix-blend-screen filter blur-[80px] animate-blob animation-delay-2000"></div>
+        <div class="ambient-blob absolute bottom-[10%] left-[20%] w-[450px] h-[450px] rounded-full bg-gray-200/80 dark:bg-slate-700/30 mix-blend-multiply dark:mix-blend-screen filter blur-[80px] animate-blob animation-delay-4000"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="relative z-10 w-full max-w-md flex flex-col items-center my-auto">
+        
+        <!-- Profile Section -->
+        <div class="flex flex-col items-center mb-10 fade-in-up" style="animation-delay: 0.1s;">
+            <div class="brand-logo-wrap" aria-hidden="true">
+                <img src="images/IconCodefrydev.svg" alt="CodeFryDev logo" width="112" height="112" class="brand-logo">
+            </div>
+            
+            <h1 class="mt-5 text-2xl font-bold tracking-tight text-gray-800 dark:text-gray-100">
+                CodeFryDev
+            </h1>
+            <p class="mt-1 text-xs font-semibold uppercase tracking-[0.2em] text-gray-400 dark:text-slate-400">
+                Support &amp; Donate
+            </p>
+            <p class="mt-3 text-gray-500 dark:text-slate-300 text-sm font-medium text-center max-w-[340px] leading-relaxed">
+                If our tools have helped you, consider supporting ongoing development of free utilities, games, and experiments for everyone.
+            </p>
+        </div>
+
+        <!-- Links Section -->
+        <div class="w-full flex flex-col gap-4">
+
+            <!-- Official Website Link -->
+            <a href="https://codefrydev.in/" target="_blank" rel="noopener noreferrer" class="fade-in-up group relative w-full flex items-center justify-between p-3 pr-5 glass-card rounded-full transition-all duration-300 hover:-translate-y-1 hover:border-[#111827] dark:hover:border-slate-300 hover:shadow-lg hover:shadow-[#111827]/10 dark:hover:shadow-slate-400/15 overflow-hidden" style="animation-delay: 0.15s;">
+                <div class="flex items-center gap-4 relative z-10">
+                    <div class="w-12 h-12 rounded-full glass-icon-bg flex items-center justify-center text-gray-500 dark:text-slate-400 group-hover:text-[#111827] dark:group-hover:text-slate-100 group-hover:bg-[#111827]/10 dark:group-hover:bg-slate-500/20 transition-colors duration-300">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm6.905 8.25h-3.32c-.31-1.637-.776-3.153-1.355-4.488 1.943.834 3.5 2.396 4.675 4.488zm-3.87 3.75h4.215c.097.557.15 1.135.15 1.75s-.053 1.193-.15 1.75h-4.215c-.068-.567-.105-1.151-.105-1.75s.037-1.183.105-1.75zm-1.62-3.75H10.585c-.068.567-.105 1.151-.105 1.75s.037 1.183.105 1.75h2.83c.068-.567.105-1.151.105-1.75s-.037-1.183-.105-1.75zm-2.83-4.992c.691 1.488 1.258 3.23 1.62 5.092H10.585c.362-1.862.929-3.604 1.62-5.092zM12 1.61c.691 1.488 1.258 3.23 1.62 5.092h-3.24c.362-1.862.929-3.604 1.62-5.092zm-4.46 2.152c-.579 1.335-1.045 2.851-1.355 4.488H2.865c1.175-2.092 2.732-3.654 4.675-4.488zm-5.465 6.488h4.215c-.068.567-.105 1.151-.105-1.75s.037 1.183.105 1.75H2.075C1.978 13.193 1.925 12.615 1.925 12s.053-1.193.15-1.75zm.79 5.25h3.32c.31 1.637.776 3.153 1.355 4.488-1.943-.834-3.5-2.396-4.675-4.488zm4.675 4.488c.579-1.335 1.045-2.851 1.355-4.488h3.32c-.362 1.862-.929 3.604-1.62 5.092-1.025.263-2.102.408-3.22.408-1.002 0-1.97-.12-2.91-.34v-.672zm5.465-4.488h-3.32c-.31-1.637-.776-3.153-1.355-4.488h4.675z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-semibold text-gray-700 dark:text-slate-100 tracking-wide text-lg group-hover:text-[#111827] dark:group-hover:text-slate-100 transition-colors duration-300">Official Website</span>
+                        <span class="text-xs text-gray-500 dark:text-slate-400 font-medium">Explore my projects & games</span>
+                    </div>
+                </div>
+                <svg class="w-5 h-5 text-gray-400 dark:text-slate-500 group-hover:text-[#111827] dark:group-hover:text-slate-200 transition-all duration-300 transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+
+            <!-- Patreon Link (#FF424D) -->
+            <a href="#" class="fade-in-up group relative w-full flex items-center justify-between p-3 pr-5 glass-card rounded-full transition-all duration-300 hover:-translate-y-1 hover:border-[#FF424D] hover:shadow-lg hover:shadow-[#FF424D]/10 dark:hover:shadow-[#FF424D]/25 overflow-hidden" style="animation-delay: 0.2s;">
+                <div class="flex items-center gap-4 relative z-10">
+                    <div class="w-12 h-12 rounded-full glass-icon-bg flex items-center justify-center text-gray-500 dark:text-slate-400 group-hover:text-[#FF424D] group-hover:bg-[#FF424D]/10 dark:group-hover:bg-[#FF424D]/25 transition-colors duration-300">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                            <path d="M15.386 0.524c-4.764 0-8.64 3.876-8.64 8.64 0 4.75 3.876 8.613 8.64 8.613 4.75 0 8.614-3.864 8.614-8.613C24 4.4 20.136 0.524 15.386 0.524zM0.003 23.537h4.22V0.524H0.003v23.013z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-semibold text-gray-700 dark:text-slate-100 tracking-wide text-lg group-hover:text-[#FF424D] transition-colors duration-300">Patreon</span>
+                        <span class="text-xs text-gray-500 dark:text-slate-400 font-medium">Exclusive content & tutorials</span>
+                    </div>
+                </div>
+                <svg class="w-5 h-5 text-gray-400 dark:text-slate-500 group-hover:text-[#FF424D] transition-all duration-300 transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+
+            <!-- Ko-fi Link (#13C3FF) -->
+            <a href="#" class="fade-in-up group relative w-full flex items-center justify-between p-3 pr-5 glass-card rounded-full transition-all duration-300 hover:-translate-y-1 hover:border-[#13C3FF] hover:shadow-lg hover:shadow-[#13C3FF]/10 dark:hover:shadow-[#13C3FF]/25 overflow-hidden" style="animation-delay: 0.3s;">
+                <div class="flex items-center gap-4 relative z-10">
+                    <div class="w-12 h-12 rounded-full glass-icon-bg flex items-center justify-center text-gray-500 dark:text-slate-400 group-hover:text-[#13C3FF] group-hover:bg-[#13C3FF]/10 dark:group-hover:bg-[#13C3FF]/25 transition-colors duration-300">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                            <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 3.011.723 4.311zm6.173.478c-.928.116-1.682.028-1.682.028V7.284h1.77s1.971.551 1.971 2.638c0 1.913-.985 2.667-2.059 3.015z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-semibold text-gray-700 dark:text-slate-100 tracking-wide text-lg group-hover:text-[#13C3FF] transition-colors duration-300">Ko-fi</span>
+                        <span class="text-xs text-gray-500 dark:text-slate-400 font-medium">Buy me a coffee</span>
+                    </div>
+                </div>
+                <svg class="w-5 h-5 text-gray-400 dark:text-slate-500 group-hover:text-[#13C3FF] transition-all duration-300 transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+
+            <!-- PayPal Link (#0079C1) -->
+            <a href="#" class="fade-in-up group relative w-full flex items-center justify-between p-3 pr-5 glass-card rounded-full transition-all duration-300 hover:-translate-y-1 hover:border-[#0079C1] hover:shadow-lg hover:shadow-[#0079C1]/10 dark:hover:shadow-[#0079C1]/25 overflow-hidden" style="animation-delay: 0.4s;">
+                <div class="flex items-center gap-4 relative z-10">
+                    <div class="w-12 h-12 rounded-full glass-icon-bg flex items-center justify-center text-gray-500 dark:text-slate-400 group-hover:text-[#0079C1] group-hover:bg-[#0079C1]/10 dark:group-hover:bg-[#0079C1]/25 transition-colors duration-300">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                            <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106a.64.64 0 0 1-.632.531z"/>
+                            <path d="M21.168 6.537a7.228 7.228 0 0 0-1.042-4.14 7.27 7.27 0 0 1 1.352 2.658c.292 1.867-.002 3.137-1.012 4.287-1.112 1.267-3.12 1.81-5.69 1.81h-7.46c-.524 0-.972.382-1.054.9L3.155 23.26a.64.64 0 0 0 .633.74h4.606c.524 0 .968-.382 1.05-.9l1.12-7.106c.082-.518.526-.9 1.05-.9h2.19c4.298 0 7.664-1.747 8.647-6.797.03-.15.054-.294.077-.437z" opacity=".5"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-semibold text-gray-700 dark:text-slate-100 tracking-wide text-lg group-hover:text-[#0079C1] transition-colors duration-300">PayPal</span>
+                        <span class="text-xs text-gray-500 dark:text-slate-400 font-medium">One-time donation</span>
+                    </div>
+                </div>
+                <svg class="w-5 h-5 text-gray-400 dark:text-slate-500 group-hover:text-[#0079C1] transition-all duration-300 transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+
+            <!-- GitHub Sponsors Link (#EA4AAA) -->
+            <a href="#" class="fade-in-up group relative w-full flex items-center justify-between p-3 pr-5 glass-card rounded-full transition-all duration-300 hover:-translate-y-1 hover:border-[#EA4AAA] hover:shadow-lg hover:shadow-[#EA4AAA]/10 dark:hover:shadow-[#EA4AAA]/25 overflow-hidden" style="animation-delay: 0.5s;">
+                <div class="flex items-center gap-4 relative z-10">
+                    <div class="w-12 h-12 rounded-full glass-icon-bg flex items-center justify-center text-gray-500 dark:text-slate-400 group-hover:text-[#EA4AAA] group-hover:bg-[#EA4AAA]/10 dark:group-hover:bg-[#EA4AAA]/25 transition-colors duration-300">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-semibold text-gray-700 dark:text-slate-100 tracking-wide text-lg group-hover:text-[#EA4AAA] transition-colors duration-300">GitHub Sponsors</span>
+                        <span class="text-xs text-gray-500 dark:text-slate-400 font-medium">Fund my open source</span>
+                    </div>
+                </div>
+                <svg class="w-5 h-5 text-gray-400 dark:text-slate-500 group-hover:text-[#EA4AAA] transition-all duration-300 transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+
+        </div>
+
+        <!-- Social Footer -->
+        <div class="mt-12 flex items-center justify-center gap-6 fade-in-up" style="animation-delay: 0.8s;">
+            <a href="https://twitter.com/codefrydev" target="_blank" rel="noopener noreferrer" class="social-link text-gray-400 hover:text-gray-900 hover:-translate-y-1 transition-all duration-300">
+                <span class="sr-only">Twitter</span>
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+            <a href="https://github.com/codefrydev" target="_blank" rel="noopener noreferrer" class="social-link text-gray-400 hover:text-gray-900 hover:-translate-y-1 transition-all duration-300">
+                <span class="sr-only">GitHub</span>
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="https://youtube.com/@codefrydev" target="_blank" rel="noopener noreferrer" class="social-link text-gray-400 hover:text-gray-900 hover:-translate-y-1 transition-all duration-300">
+                <span class="sr-only">YouTube</span>
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="https://codefrydev.in/" target="_blank" rel="noopener noreferrer" class="social-link text-gray-400 hover:text-gray-900 hover:-translate-y-1 transition-all duration-300">
+                <span class="sr-only">Website</span>
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm6.905 8.25h-3.32c-.31-1.637-.776-3.153-1.355-4.488 1.943.834 3.5 2.396 4.675 4.488zm-3.87 3.75h4.215c.097.557.15 1.135.15 1.75s-.053 1.193-.15 1.75h-4.215c-.068-.567-.105-1.151-.105-1.75s.037-1.183.105-1.75zm-1.62-3.75H10.585c-.068.567-.105 1.151-.105 1.75s.037 1.183.105 1.75h2.83c.068-.567.105-1.151.105-1.75s-.037-1.183-.105-1.75zm-2.83-4.992c.691 1.488 1.258 3.23 1.62 5.092H10.585c.362-1.862.929-3.604 1.62-5.092zM12 1.61c.691 1.488 1.258 3.23 1.62 5.092h-3.24c.362-1.862.929-3.604 1.62-5.092zm-4.46 2.152c-.579 1.335-1.045 2.851-1.355 4.488H2.865c1.175-2.092 2.732-3.654 4.675-4.488zm-5.465 6.488h4.215c-.068.567-.105 1.151-.105-1.75s.037 1.183.105 1.75H2.075C1.978 13.193 1.925 12.615 1.925 12s.053-1.193.15-1.75zm.79 5.25h3.32c.31 1.637.776 3.153 1.355 4.488-1.943-.834-3.5-2.396-4.675-4.488zm4.675 4.488c.579-1.335 1.045-2.851 1.355-4.488h3.32c-.362 1.862-.929 3.604-1.62 5.092-1.025.263-2.102.408-3.22.408-1.002 0-1.97-.12-2.91-.34v-.672zm5.465-4.488h-3.32c-.31-1.637-.776-3.153-1.355-4.488h4.675z"/>
+                </svg>
+            </a>
+        </div>
+        
+        <!-- Branding -->
+        <div class="mt-8 mb-4 text-center">
+            <a href="https://codefrydev.in/" class="footer-brand text-xs text-gray-400 font-bold tracking-[0.2em] uppercase hover:text-gray-600 transition-colors no-underline">codefrydev.in</a>
+        </div>
+    </main>
+
+    <script>
+        // --- Theme Toggle Logic ---
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const darkIcon = document.getElementById('theme-toggle-dark-icon');
+        const lightIcon = document.getElementById('theme-toggle-light-icon');
+
+        // Check initial theme based on system preference or local storage
+        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            lightIcon.classList.remove('hidden');
+        } else {
+            darkIcon.classList.remove('hidden');
+        }
+
+        themeToggleBtn.addEventListener('click', function() {
+            darkIcon.classList.toggle('hidden');
+            lightIcon.classList.toggle('hidden');
+
+            if (document.documentElement.classList.contains('dark')) {
+                document.documentElement.classList.remove('dark');
+                localStorage.theme = 'light';
+            } else {
+                document.documentElement.classList.add('dark');
+                localStorage.theme = 'dark';
+            }
+        });
+    </script>
+</body>
+</html>
